@@ -1,0 +1,20 @@
+======= Buoi 7 =======
+    * react-router-dom
+
+======= Buoi 8 =======
+    * fetch data: axios
+    * ListMovie
+    * Detail
+
+======= Buoi 9 =======
+    * Authentication
+    * Guard
+
+======= Buoi 10 =======
+    * Add User
+    * Authentication
+
+======= Buoi 11 =======
+    * Refactor routing
+    * alias
+    * deployment
